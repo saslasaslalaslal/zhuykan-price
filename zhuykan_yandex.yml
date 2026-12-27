@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <yml_catalog>
   <shop>
     <categories>
@@ -27,957 +27,337 @@
       <offer id="ZK-1-1">
         <name>Металлокерамическая коронка на титановом сплаве (Китай)</name>
         <vendor>Жуйкан</vendor>
-        <price>4200</price>
-        <currencyId>RUB</currencyId>
+        <price>350</price>
+        <currencyId>CNY</currencyId>
         <categoryId>1</categoryId>
-        <description>Керамическая облицовка на металлическом каркасе. Цена за одну коронку в Хэйхэ.</description>
-        <shortDescription>Керамическая облицовка на металлическом каркасе. Цена за одну коронку в Хэйхэ.</shortDescription>
+        <description>Керамическая облицовка на металлическом каркасе. Цена за одну коронку в Хэйхэ. Цена по прайсу — 4200 ₽. Пересчёт в юани по условному курсу 12 ₽ за 1 ¥.</description>
+        <shortDescription>Керамическая облицовка на металлическом каркасе. Цена за одну коронку в Хэйхэ. Цена по прайсу — 4200 ₽. Пересчёт в юани по условному курсу 12 ₽ за 1 ¥.</shortDescription>
         <url>https://chinazub-heihe.ru/uslugi/protezirovanie</url>
       </offer>
       <offer id="ZK-1-2">
         <name>Металлокерамическая коронка на титановом сплаве (Япония)</name>
         <vendor>Жуйкан</vendor>
-        <price>5600</price>
-        <currencyId>RUB</currencyId>
+        <price>466.67</price>
+        <currencyId>CNY</currencyId>
         <categoryId>1</categoryId>
-        <description>Керамическая облицовка на металлическом каркасе. Цена за одну коронку в Хэйхэ.</description>
-        <shortDescription>Керамическая облицовка на металлическом каркасе. Цена за одну коронку в Хэйхэ.</shortDescription>
+        <description>Керамическая облицовка на металлическом каркасе. Цена за одну коронку в Хэйхэ. Цена по прайсу — 5600 ₽. Пересчёт в юани по условному курсу 12 ₽ за 1 ¥.</description>
+        <shortDescription>Керамическая облицовка на металлическом каркасе. Цена за одну коронку в Хэйхэ. Цена по прайсу — 5600 ₽. Пересчёт в юани по условному курсу 12 ₽ за 1 ¥.</shortDescription>
         <url>https://chinazub-heihe.ru/uslugi/protezirovanie</url>
       </offer>
       <offer id="ZK-1-3">
         <name>Металлокерамическая коронка на титановом сплаве (Германия)</name>
         <vendor>Жуйкан</vendor>
-        <price>6500</price>
-        <currencyId>RUB</currencyId>
+        <price>541.67</price>
+        <currencyId>CNY</currencyId>
         <categoryId>1</categoryId>
-        <description>Керамическая облицовка на металлическом каркасе. Цена за одну коронку в Хэйхэ.</description>
-        <shortDescription>Керамическая облицовка на металлическом каркасе. Цена за одну коронку в Хэйхэ.</shortDescription>
+        <description>Керамическая облицовка на металлическом каркасе. Цена за одну коронку в Хэйхэ. Цена по прайсу — 6500 ₽. Пересчёт в юани по условному курсу 12 ₽ за 1 ¥.</description>
+        <shortDescription>Керамическая облицовка на металлическом каркасе. Цена за одну коронку в Хэйхэ. Цена по прайсу — 6500 ₽. Пересчёт в юани по условному курсу 12 ₽ за 1 ¥.</shortDescription>
         <url>https://chinazub-heihe.ru/uslugi/protezirovanie</url>
       </offer>
       <offer id="ZK-1-4">
         <name>Металлокерамическая коронка на кобальт-хромовом сплаве (Китай)</name>
         <vendor>Жуйкан</vendor>
-        <price>5600</price>
-        <currencyId>RUB</currencyId>
+        <price>466.67</price>
+        <currencyId>CNY</currencyId>
         <categoryId>1</categoryId>
-        <description>Керамическая облицовка на металлическом каркасе. Цена за одну коронку в Хэйхэ.</description>
-        <shortDescription>Керамическая облицовка на металлическом каркасе. Цена за одну коронку в Хэйхэ.</shortDescription>
+        <description>Керамическая облицовка на металлическом каркасе. Цена за одну коронку в Хэйхэ. Цена по прайсу — 5600 ₽. Пересчёт в юани по условному курсу 12 ₽ за 1 ¥.</description>
+        <shortDescription>Керамическая облицовка на металлическом каркасе. Цена за одну коронку в Хэйхэ. Цена по прайсу — 5600 ₽. Пересчёт в юани по условному курсу 12 ₽ за 1 ¥.</shortDescription>
         <url>https://chinazub-heihe.ru/uslugi/protezirovanie</url>
       </offer>
       <offer id="ZK-1-5">
         <name>Металлокерамическая коронка на кобальт-хромовом сплаве (Япония)</name>
         <vendor>Жуйкан</vendor>
-        <price>6800</price>
-        <currencyId>RUB</currencyId>
+        <price>566.67</price>
+        <currencyId>CNY</currencyId>
         <categoryId>1</categoryId>
-        <description>Керамическая облицовка на металлическом каркасе. Цена за одну коронку в Хэйхэ.</description>
-        <shortDescription>Керамическая облицовка на металлическом каркасе. Цена за одну коронку в Хэйхэ.</shortDescription>
+        <description>Керамическая облицовка на металлическом каркасе. Цена за одну коронку в Хэйхэ. Цена по прайсу — 6800 ₽. Пересчёт в юани по условному курсу 12 ₽ за 1 ¥.</description>
+        <shortDescription>Керамическая облицовка на металлическом каркасе. Цена за одну коронку в Хэйхэ. Цена по прайсу — 6800 ₽. Пересчёт в юани по условному курсу 12 ₽ за 1 ¥.</shortDescription>
         <url>https://chinazub-heihe.ru/uslugi/protezirovanie</url>
       </offer>
       <offer id="ZK-1-6">
         <name>Металлокерамическая коронка на кобальт-хромовом сплаве (Германия)</name>
         <vendor>Жуйкан</vendor>
-        <price>8500</price>
-        <currencyId>RUB</currencyId>
+        <price>708.33</price>
+        <currencyId>CNY</currencyId>
         <categoryId>1</categoryId>
-        <description>Керамическая облицовка на металлическом каркасе. Цена за одну коронку в Хэйхэ.</description>
-        <shortDescription>Керамическая облицовка на металлическом каркасе. Цена за одну коронку в Хэйхэ.</shortDescription>
+        <description>Керамическая облицовка на металлическом каркасе. Цена за одну коронку в Хэйхэ. Цена по прайсу — 8500 ₽. Пересчёт в юани по условному курсу 12 ₽ за 1 ¥.</description>
+        <shortDescription>Керамическая облицовка на металлическом каркасе. Цена за одну коронку в Хэйхэ. Цена по прайсу — 8500 ₽. Пересчёт в юани по условному курсу 12 ₽ за 1 ¥.</shortDescription>
         <url>https://chinazub-heihe.ru/uslugi/protezirovanie</url>
       </offer>
       <offer id="ZK-1-7">
         <name>Коронка из диоксида циркония (Китай)</name>
         <vendor>Жуйкан</vendor>
-        <price>12000</price>
-        <currencyId>RUB</currencyId>
+        <price>1000</price>
+        <currencyId>CNY</currencyId>
         <categoryId>1</categoryId>
-        <description>Безметалловая керамика на основе диоксида циркония. Цена за одну коронку в Хэйхэ.</description>
-        <shortDescription>Безметалловая керамика на основе диоксида циркония. Цена за одну коронку в Хэйхэ.</shortDescription>
+        <description>Безметалловая керамика на основе диоксида циркония. Цена за одну коронку в Хэйхэ. Цена по прайсу — 12000 ₽. Пересчёт в юани по условному курсу 12 ₽ за 1 ¥.</description>
+        <shortDescription>Безметалловая керамика на основе диоксида циркония. Цена за одну коронку в Хэйхэ. Цена по прайсу — 12000 ₽. Пересчёт в юани по условному курсу 12 ₽ за 1 ¥.</shortDescription>
         <url>https://chinazub-heihe.ru/uslugi/protezirovanie</url>
       </offer>
       <offer id="ZK-1-8">
         <name>Коронка из диоксида циркония (Япония)</name>
         <vendor>Жуйкан</vendor>
-        <price>14000</price>
-        <currencyId>RUB</currencyId>
+        <price>1166.67</price>
+        <currencyId>CNY</currencyId>
         <categoryId>1</categoryId>
-        <description>Безметалловая керамика на основе диоксида циркония. Цена за одну коронку в Хэйхэ.</description>
-        <shortDescription>Безметалловая керамика на основе диоксида циркония. Цена за одну коронку в Хэйхэ.</shortDescription>
+        <description>Безметалловая керамика на основе диоксида циркония. Цена за одну коронку в Хэйхэ. Цена по прайсу — 14000 ₽. Пересчёт в юани по условному курсу 12 ₽ за 1 ¥.</description>
+        <shortDescription>Безметалловая керамика на основе диоксида циркония. Цена за одну коронку в Хэйхэ. Цена по прайсу — 14000 ₽. Пересчёт в юани по условному курсу 12 ₽ за 1 ¥.</shortDescription>
         <url>https://chinazub-heihe.ru/uslugi/protezirovanie</url>
       </offer>
       <offer id="ZK-1-9">
         <name>Коронка из диоксида циркония (Германия)</name>
         <vendor>Жуйкан</vendor>
-        <price>16000</price>
-        <currencyId>RUB</currencyId>
+        <price>1333.33</price>
+        <currencyId>CNY</currencyId>
         <categoryId>1</categoryId>
-        <description>Безметалловая керамика на основе диоксида циркония. Цена за одну коронку в Хэйхэ.</description>
-        <shortDescription>Безметалловая керамика на основе диоксида циркония. Цена за одну коронку в Хэйхэ.</shortDescription>
+        <description>Безметалловая керамика на основе диоксида циркония. Цена за одну коронку в Хэйхэ. Цена по прайсу — 16000 ₽. Пересчёт в юани по условному курсу 12 ₽ за 1 ¥.</description>
+        <shortDescription>Безметалловая керамика на основе диоксида циркония. Цена за одну коронку в Хэйхэ. Цена по прайсу — 16000 ₽. Пересчёт в юани по условному курсу 12 ₽ за 1 ¥.</shortDescription>
         <url>https://chinazub-heihe.ru/uslugi/protezirovanie</url>
       </offer>
       <offer id="ZK-2-1">
         <name>Имплантация одного зуба (Китай)</name>
         <vendor>Жуйкан</vendor>
-        <price>55000</price>
-        <currencyId>RUB</currencyId>
+        <price>4583.33</price>
+        <currencyId>CNY</currencyId>
         <categoryId>2</categoryId>
-        <description>Установка одного зубного имплантата в Хэйхэ. Состав услуги и этапы лечения уточняются на консультации.</description>
-        <shortDescription>Установка одного зубного имплантата в Хэйхэ. Состав услуги и этапы лечения уточняются на консультации.</shortDescription>
+        <description>Установка одного зубного имплантата в Хэйхэ. Состав услуги и этапы лечения уточняются на консультации. Цена по прайсу — 55000 ₽. Пересчёт в юани по условному курсу 12 ₽ за 1 ¥.</description>
+        <shortDescription>Установка одного зубного имплантата в Хэйхэ. Состав услуги и этапы лечения уточняются на консультации. Цена по прайсу — 55000 ₽. Пересчёт в юани по условному курсу 12 ₽ за 1 ¥.</shortDescription>
         <url>https://chinazub-heihe.ru/uslugi/implantaciya</url>
       </offer>
       <offer id="ZK-2-2">
         <name>Имплантация одного зуба (Япония)</name>
         <vendor>Жуйкан</vendor>
-        <price>65000</price>
-        <currencyId>RUB</currencyId>
+        <price>5416.67</price>
+        <currencyId>CNY</currencyId>
         <categoryId>2</categoryId>
-        <description>Установка одного зубного имплантата в Хэйхэ. Состав услуги и этапы лечения уточняются на консультации.</description>
-        <shortDescription>Установка одного зубного имплантата в Хэйхэ. Состав услуги и этапы лечения уточняются на консультации.</shortDescription>
+        <description>Установка одного зубного имплантата в Хэйхэ. Состав услуги и этапы лечения уточняются на консультации. Цена по прайсу — 65000 ₽. Пересчёт в юани по условному курсу 12 ₽ за 1 ¥.</description>
+        <shortDescription>Установка одного зубного имплантата в Хэйхэ. Состав услуги и этапы лечения уточняются на консультации. Цена по прайсу — 65000 ₽. Пересчёт в юани по условному курсу 12 ₽ за 1 ¥.</shortDescription>
         <url>https://chinazub-heihe.ru/uslugi/implantaciya</url>
       </offer>
       <offer id="ZK-2-3">
         <name>Имплантация одного зуба (Германия)</name>
         <vendor>Жуйкан</vendor>
-        <price>75000</price>
-        <currencyId>RUB</currencyId>
+        <price>6250</price>
+        <currencyId>CNY</currencyId>
         <categoryId>2</categoryId>
-        <description>Установка одного зубного имплантата в Хэйхэ. Состав услуги и этапы лечения уточняются на консультации.</description>
-        <shortDescription>Установка одного зубного имплантата в Хэйхэ. Состав услуги и этапы лечения уточняются на консультации.</shortDescription>
+        <description>Установка одного зубного имплантата в Хэйхэ. Состав услуги и этапы лечения уточняются на консультации. Цена по прайсу — 75000 ₽. Пересчёт в юани по условному курсу 12 ₽ за 1 ¥.</description>
+        <shortDescription>Установка одного зубного имплантата в Хэйхэ. Состав услуги и этапы лечения уточняются на консультации. Цена по прайсу — 75000 ₽. Пересчёт в юани по условному курсу 12 ₽ за 1 ¥.</shortDescription>
         <url>https://chinazub-heihe.ru/uslugi/implantaciya</url>
       </offer>
       <offer id="ZK-3-1">
         <name>Профессиональная чистка зубов</name>
         <vendor>Жуйкан</vendor>
-        <price>2500</price>
-        <currencyId>RUB</currencyId>
+        <price>208.33</price>
+        <currencyId>CNY</currencyId>
         <categoryId>3</categoryId>
-        <description>Профессиональная чистка зубов в медицинском центре «Жуйкан», Хэйхэ.</description>
-        <shortDescription>Профессиональная чистка зубов в медицинском центре «Жуйкан», Хэйхэ.</shortDescription>
+        <description>Профессиональная чистка зубов в медицинском центре «Жуйкан», Хэйхэ. Цена по прайсу — 2500 ₽. Пересчёт в юани по условному курсу 12 ₽ за 1 ¥.</description>
+        <shortDescription>Профессиональная чистка зубов в медицинском центре «Жуйкан», Хэйхэ. Цена по прайсу — 2500 ₽. Пересчёт в юани по условному курсу 12 ₽ за 1 ¥.</shortDescription>
       </offer>
       <offer id="ZK-3-2">
         <name>Полировка зубов</name>
         <vendor>Жуйкан</vendor>
-        <price>1500</price>
-        <currencyId>RUB</currencyId>
+        <price>125</price>
+        <currencyId>CNY</currencyId>
         <categoryId>3</categoryId>
-        <description>Полировка зубов в медицинском центре «Жуйкан», Хэйхэ.</description>
-        <shortDescription>Полировка зубов в медицинском центре «Жуйкан», Хэйхэ.</shortDescription>
+        <description>Полировка зубов в медицинском центре «Жуйкан», Хэйхэ. Цена по прайсу — 1500 ₽. Пересчёт в юани по условному курсу 12 ₽ за 1 ¥.</description>
+        <shortDescription>Полировка зубов в медицинском центре «Жуйкан», Хэйхэ. Цена по прайсу — 1500 ₽. Пересчёт в юани по условному курсу 12 ₽ за 1 ¥.</shortDescription>
       </offer>
       <offer id="ZK-3-3">
         <name>Пломбирование зуба</name>
         <vendor>Жуйкан</vendor>
-        <price>1500</price>
-        <currencyId>RUB</currencyId>
+        <price>125</price>
+        <currencyId>CNY</currencyId>
         <categoryId>3</categoryId>
-        <description>Варианты стоимости по прайсу — 1 500 / 3 000 / 5 000 ₽. Итоговую стоимость уточняет стоматолог после осмотра.</description>
-        <shortDescription>Варианты стоимости по прайсу — 1 500 / 3 000 / 5 000 ₽. Итоговую стоимость уточняет стоматолог после осмотра.</shortDescription>
+        <description>Итоговую стоимость уточняет стоматолог после осмотра. Цена по прайсу — 1500 / 3000 / 5000 ₽. Пересчёт в юани по условному курсу 12 ₽ за 1 ¥.</description>
+        <shortDescription>Итоговую стоимость уточняет стоматолог после осмотра. Цена по прайсу — 1500 / 3000 / 5000 ₽. Пересчёт в юани по условному курсу 12 ₽ за 1 ¥.</shortDescription>
       </offer>
       <offer id="ZK-4-1">
         <name>Съёмный зубной протез со стальной основой</name>
         <vendor>Жуйкан</vendor>
-        <price>15000</price>
-        <currencyId>RUB</currencyId>
+        <price>1250</price>
+        <currencyId>CNY</currencyId>
         <categoryId>4</categoryId>
-        <description>Диапазон цен по прайсу — 15 000–25 000 ₽. Итоговую стоимость уточняет стоматолог после осмотра.</description>
-        <shortDescription>Диапазон цен по прайсу — 15 000–25 000 ₽. Итоговую стоимость уточняет стоматолог после осмотра.</shortDescription>
+        <description>Итоговую стоимость уточняет стоматолог после осмотра. Цена по прайсу — 15000–25000 ₽. Пересчёт в юани по условному курсу 12 ₽ за 1 ¥.</description>
+        <shortDescription>Итоговую стоимость уточняет стоматолог после осмотра. Цена по прайсу — 15000–25000 ₽. Пересчёт в юани по условному курсу 12 ₽ за 1 ¥.</shortDescription>
         <url>https://chinazub-heihe.ru/uslugi/protezirovanie</url>
       </offer>
       <offer id="ZK-4-2">
         <name>Съёмный зубной протез на основе из кобальт-хромового сплава</name>
         <vendor>Жуйкан</vendor>
-        <price>35000</price>
-        <currencyId>RUB</currencyId>
+        <price>2916.67</price>
+        <currencyId>CNY</currencyId>
         <categoryId>4</categoryId>
-        <description>Диапазон цен по прайсу — 35 000–48 000 ₽. Итоговую стоимость уточняет стоматолог после осмотра.</description>
-        <shortDescription>Диапазон цен по прайсу — 35 000–48 000 ₽. Итоговую стоимость уточняет стоматолог после осмотра.</shortDescription>
+        <description>Итоговую стоимость уточняет стоматолог после осмотра. Цена по прайсу — 35000–48000 ₽. Пересчёт в юани по условному курсу 12 ₽ за 1 ¥.</description>
+        <shortDescription>Итоговую стоимость уточняет стоматолог после осмотра. Цена по прайсу — 35000–48000 ₽. Пересчёт в юани по условному курсу 12 ₽ за 1 ¥.</shortDescription>
         <url>https://chinazub-heihe.ru/uslugi/protezirovanie</url>
       </offer>
       <offer id="ZK-4-3">
         <name>Бюгельный протез на микрозамках из немецких материалов</name>
         <vendor>Жуйкан</vendor>
-        <price>56000</price>
-        <currencyId>RUB</currencyId>
+        <price>4666.67</price>
+        <currencyId>CNY</currencyId>
         <categoryId>4</categoryId>
-        <description>Диапазон цен по прайсу — 56 000–68 000 ₽. Итоговую стоимость уточняет стоматолог после осмотра.</description>
-        <shortDescription>Диапазон цен по прайсу — 56 000–68 000 ₽. Итоговую стоимость уточняет стоматолог после осмотра.</shortDescription>
+        <description>Итоговую стоимость уточняет стоматолог после осмотра. Цена по прайсу — 56000–68000 ₽. Пересчёт в юани по условному курсу 12 ₽ за 1 ¥.</description>
+        <shortDescription>Итоговую стоимость уточняет стоматолог после осмотра. Цена по прайсу — 56000–68000 ₽. Пересчёт в юани по условному курсу 12 ₽ за 1 ¥.</shortDescription>
         <url>https://chinazub-heihe.ru/uslugi/protezirovanie</url>
       </offer>
       <offer id="ZK-4-4">
         <name>Съёмный зубной протез с вакуумной фиксацией</name>
         <vendor>Жуйкан</vendor>
-        <price>85000</price>
-        <currencyId>RUB</currencyId>
+        <price>7083.33</price>
+        <currencyId>CNY</currencyId>
         <categoryId>4</categoryId>
-        <description>Диапазон цен по прайсу — 85 000–150 000 ₽. Итоговую стоимость уточняет стоматолог после осмотра.</description>
-        <shortDescription>Диапазон цен по прайсу — 85 000–150 000 ₽. Итоговую стоимость уточняет стоматолог после осмотра.</shortDescription>
+        <description>Итоговую стоимость уточняет стоматолог после осмотра. Цена по прайсу — 85000–150000 ₽. Пересчёт в юани по условному курсу 12 ₽ за 1 ¥.</description>
+        <shortDescription>Итоговую стоимость уточняет стоматолог после осмотра. Цена по прайсу — 85000–150000 ₽. Пересчёт в юани по условному курсу 12 ₽ за 1 ¥.</shortDescription>
         <url>https://chinazub-heihe.ru/uslugi/protezirovanie</url>
       </offer>
       <offer id="ZK-5-1">
         <name>Чистка лица с уходом и массажем</name>
         <vendor>Жуйкан</vendor>
-        <price>2400</price>
-        <currencyId>RUB</currencyId>
+        <price>200</price>
+        <currencyId>CNY</currencyId>
         <categoryId>5</categoryId>
-        <description>Стоимость в Хэйхэ — 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
+        <description>Стоимость в Хэйхэ — 200 ¥.</description>
+        <shortDescription>Стоимость в Хэйхэ — 200 ¥.</shortDescription>
       </offer>
       <offer id="ZK-5-2">
         <name>Массаж головы с мытьём волос</name>
         <vendor>Жуйкан</vendor>
-        <price>2400</price>
-        <currencyId>RUB</currencyId>
+        <price>200</price>
+        <currencyId>CNY</currencyId>
         <categoryId>5</categoryId>
-        <description>Стоимость в Хэйхэ — 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
+        <description>Стоимость в Хэйхэ — 200 ¥.</description>
+        <shortDescription>Стоимость в Хэйхэ — 200 ¥.</shortDescription>
       </offer>
       <offer id="ZK-5-3">
         <name>Мытьё головы</name>
         <vendor>Жуйкан</vendor>
-        <price>1200</price>
-        <currencyId>RUB</currencyId>
+        <price>100</price>
+        <currencyId>CNY</currencyId>
         <categoryId>5</categoryId>
-        <description>Стоимость в Хэйхэ — 100 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 100 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
+        <description>Стоимость в Хэйхэ — 100 ¥.</description>
+        <shortDescription>Стоимость в Хэйхэ — 100 ¥.</shortDescription>
       </offer>
       <offer id="ZK-6-1">
         <name>Лазерная эпиляция</name>
         <vendor>Жуйкан</vendor>
-        <price>7200</price>
-        <currencyId>RUB</currencyId>
+        <price>600</price>
+        <currencyId>CNY</currencyId>
         <categoryId>6</categoryId>
-        <description>Диапазон цен по прайсу — 7 200–24 000 ₽. Стоимость в Хэйхэ — 600–2 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Диапазон цен по прайсу — 7 200–24 000 ₽. Стоимость в Хэйхэ — 600–2 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
+        <description>Стоимость в Хэйхэ — 600–2000 ¥.</description>
+        <shortDescription>Стоимость в Хэйхэ — 600–2000 ¥.</shortDescription>
       </offer>
       <offer id="ZK-6-2">
         <name>Коррекция купероза</name>
         <vendor>Жуйкан</vendor>
-        <price>7200</price>
-        <currencyId>RUB</currencyId>
+        <price>600</price>
+        <currencyId>CNY</currencyId>
         <categoryId>6</categoryId>
-        <description>Диапазон цен по прайсу — 7 200–24 000 ₽. Стоимость в Хэйхэ — 600–2 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Диапазон цен по прайсу — 7 200–24 000 ₽. Стоимость в Хэйхэ — 600–2 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
+        <description>Стоимость в Хэйхэ — 600–2000 ¥.</description>
+        <shortDescription>Стоимость в Хэйхэ — 600–2000 ¥.</shortDescription>
       </offer>
       <offer id="ZK-6-3">
         <name>Ультразвуковой лифтинг лица</name>
         <vendor>Жуйкан</vendor>
-        <price>22800</price>
-        <currencyId>RUB</currencyId>
+        <price>1900</price>
+        <currencyId>CNY</currencyId>
         <categoryId>6</categoryId>
-        <description>Диапазон цен по прайсу — 22 800–34 800 ₽. Стоимость в Хэйхэ — 1 900–2 900 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Диапазон цен по прайсу — 22 800–34 800 ₽. Стоимость в Хэйхэ — 1 900–2 900 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
+        <description>Стоимость в Хэйхэ — 1900–2900 ¥.</description>
+        <shortDescription>Стоимость в Хэйхэ — 1900–2900 ¥.</shortDescription>
       </offer>
       <offer id="ZK-6-4">
         <name>Коррекция акне</name>
         <vendor>Жуйкан</vendor>
-        <price>2400</price>
-        <currencyId>RUB</currencyId>
+        <price>200</price>
+        <currencyId>CNY</currencyId>
         <categoryId>6</categoryId>
-        <description>Диапазон цен по прайсу — 2 400–36 000 ₽. Стоимость в Хэйхэ — 200–3 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Диапазон цен по прайсу — 2 400–36 000 ₽. Стоимость в Хэйхэ — 200–3 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
+        <description>Стоимость в Хэйхэ — 200–3000 ¥.</description>
+        <shortDescription>Стоимость в Хэйхэ — 200–3000 ¥.</shortDescription>
       </offer>
-      <!-- ZK-6-5 • Удаление папиллом, бородавок и родинок китайскими травами • цена не указана -->
+      
       <offer id="ZK-7-1">
         <name>Коррекция морщин лица</name>
         <vendor>Жуйкан</vendor>
-        <price>14400</price>
-        <currencyId>RUB</currencyId>
+        <price>1200</price>
+        <currencyId>CNY</currencyId>
         <categoryId>7</categoryId>
-        <description>Стоимость в Хэйхэ — 1 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 1 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
+        <description>Стоимость в Хэйхэ — 1200 ¥.</description>
+        <shortDescription>Стоимость в Хэйхэ — 1200 ¥.</shortDescription>
       </offer>
       <offer id="ZK-7-2">
         <name>Коррекция морщин на лбу</name>
         <vendor>Жуйкан</vendor>
-        <price>14400</price>
-        <currencyId>RUB</currencyId>
+        <price>1200</price>
+        <currencyId>CNY</currencyId>
         <categoryId>7</categoryId>
-        <description>Стоимость в Хэйхэ — 1 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 1 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
+        <description>Стоимость в Хэйхэ — 1200 ¥.</description>
+        <shortDescription>Стоимость в Хэйхэ — 1200 ¥.</shortDescription>
       </offer>
       <offer id="ZK-7-3">
         <name>Коррекция межбровных морщин</name>
         <vendor>Жуйкан</vendor>
-        <price>14400</price>
-        <currencyId>RUB</currencyId>
+        <price>1200</price>
+        <currencyId>CNY</currencyId>
         <categoryId>7</categoryId>
-        <description>Стоимость в Хэйхэ — 1 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 1 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
+        <description>Стоимость в Хэйхэ — 1200 ¥.</description>
+        <shortDescription>Стоимость в Хэйхэ — 1200 ¥.</shortDescription>
       </offer>
       <offer id="ZK-7-4">
         <name>Коррекция морщин под носом</name>
         <vendor>Жуйкан</vendor>
-        <price>14400</price>
-        <currencyId>RUB</currencyId>
+        <price>1200</price>
+        <currencyId>CNY</currencyId>
         <categoryId>7</categoryId>
-        <description>Стоимость в Хэйхэ — 1 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 1 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
+        <description>Стоимость в Хэйхэ — 1200 ¥.</description>
+        <shortDescription>Стоимость в Хэйхэ — 1200 ¥.</shortDescription>
       </offer>
       <offer id="ZK-7-5">
         <name>Коррекция носогубных складок</name>
         <vendor>Жуйкан</vendor>
-        <price>14400</price>
-        <currencyId>RUB</currencyId>
+        <price>1200</price>
+        <currencyId>CNY</currencyId>
         <categoryId>7</categoryId>
-        <description>Стоимость в Хэйхэ — 1 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 1 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
+        <description>Стоимость в Хэйхэ — 1200 ¥.</description>
+        <shortDescription>Стоимость в Хэйхэ — 1200 ¥.</shortDescription>
       </offer>
       <offer id="ZK-7-6">
         <name>Осветление кожи лица</name>
         <vendor>Жуйкан</vendor>
-        <price>14400</price>
-        <currencyId>RUB</currencyId>
+        <price>1200</price>
+        <currencyId>CNY</currencyId>
         <categoryId>7</categoryId>
-        <description>Стоимость в Хэйхэ — 1 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 1 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
+        <description>Стоимость в Хэйхэ — 1200 ¥.</description>
+        <shortDescription>Стоимость в Хэйхэ — 1200 ¥.</shortDescription>
       </offer>
       <offer id="ZK-7-7">
         <name>Осветление кожи с препаратом «Глутакс»</name>
         <vendor>Жуйкан</vendor>
-        <price>14400</price>
-        <currencyId>RUB</currencyId>
+        <price>1200</price>
+        <currencyId>CNY</currencyId>
         <categoryId>7</categoryId>
-        <description>Стоимость в Хэйхэ — 1 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 1 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
+        <description>Стоимость в Хэйхэ — 1200 ¥.</description>
+        <shortDescription>Стоимость в Хэйхэ — 1200 ¥.</shortDescription>
       </offer>
       <offer id="ZK-8-1">
         <name>Коррекция области под глазами гиалуроновой кислотой</name>
         <vendor>Жуйкан</vendor>
-        <price>14400</price>
-        <currencyId>RUB</currencyId>
+        <price>1200</price>
+        <currencyId>CNY</currencyId>
         <categoryId>8</categoryId>
-        <description>Стоимость в Хэйхэ — 1 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 1 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
+        <description>Стоимость в Хэйхэ — 1200 ¥.</description>
+        <shortDescription>Стоимость в Хэйхэ — 1200 ¥.</shortDescription>
       </offer>
       <offer id="ZK-8-2">
         <name>Ботулинотерапия</name>
         <vendor>Жуйкан</vendor>
-        <price>14400</price>
-        <currencyId>RUB</currencyId>
+        <price>1200</price>
+        <currencyId>CNY</currencyId>
         <categoryId>8</categoryId>
-        <description>Стоимость в Хэйхэ — 1 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 1 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
+        <description>Стоимость в Хэйхэ — 1200 ¥.</description>
+        <shortDescription>Стоимость в Хэйхэ — 1200 ¥.</shortDescription>
       </offer>
       <offer id="ZK-8-3">
         <name>Коррекция формы подбородка</name>
         <vendor>Жуйкан</vendor>
-        <price>14400</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>8</categoryId>
-        <description>Стоимость в Хэйхэ — 1 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 1 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-8-4">
-        <name>Коррекция формы лба</name>
-        <vendor>Жуйкан</vendor>
-        <price>14400</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>8</categoryId>
-        <description>Стоимость в Хэйхэ — 1 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 1 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-8-5">
-        <name>Увеличение губ</name>
-        <vendor>Жуйкан</vendor>
-        <price>14400</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>8</categoryId>
-        <description>Стоимость в Хэйхэ — 1 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 1 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-8-6">
-        <name>Косметологическая подтяжка лица</name>
-        <vendor>Жуйкан</vendor>
-        <price>14400</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>8</categoryId>
-        <description>Стоимость в Хэйхэ — 1 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 1 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-8-7">
-        <name>Инъекционный лифтинг лица</name>
-        <vendor>Жуйкан</vendor>
-        <price>14400</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>8</categoryId>
-        <description>Стоимость в Хэйхэ — 1 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 1 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-9-1">
-        <name>Процедура для коррекции веса</name>
-        <vendor>Жуйкан</vendor>
-        <price>14400</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>9</categoryId>
-        <description>Стоимость в Хэйхэ — 1 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 1 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-9-2">
-        <name>Инъекционная коррекция области живота</name>
-        <vendor>Жуйкан</vendor>
-        <price>14400</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>9</categoryId>
-        <description>Стоимость в Хэйхэ — 1 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 1 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-9-3">
-        <name>Косметологическая коррекция второго подбородка</name>
-        <vendor>Жуйкан</vendor>
-        <price>14400</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>9</categoryId>
-        <description>Стоимость в Хэйхэ — 1 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 1 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-9-4">
-        <name>Коррекция дряблости кожи рук</name>
-        <vendor>Жуйкан</vendor>
-        <price>14400</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>9</categoryId>
-        <description>Стоимость в Хэйхэ — 1 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 1 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-9-5">
-        <name>Коррекция жировых отложений на бёдрах</name>
-        <vendor>Жуйкан</vendor>
-        <price>14400</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>9</categoryId>
-        <description>Стоимость в Хэйхэ — 1 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 1 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-9-6">
-        <name>Коррекция области икр</name>
-        <vendor>Жуйкан</vendor>
-        <price>14400</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>9</categoryId>
-        <description>Стоимость в Хэйхэ — 1 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 1 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <!-- ZK-10-1 • Татуаж • цена не указана -->
-      <offer id="ZK-10-2">
-        <name>Перманентный макияж губ</name>
-        <vendor>Жуйкан</vendor>
-        <price>3600</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>10</categoryId>
-        <description>Диапазон цен по прайсу — 3 600–9 600 ₽. Стоимость в Хэйхэ — 300–800 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Диапазон цен по прайсу — 3 600–9 600 ₽. Стоимость в Хэйхэ — 300–800 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-10-3">
-        <name>Межресничный татуаж</name>
-        <vendor>Жуйкан</vendor>
-        <price>3600</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>10</categoryId>
-        <description>Диапазон цен по прайсу — 3 600–6 000 ₽. Стоимость в Хэйхэ — 300–500 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Диапазон цен по прайсу — 3 600–6 000 ₽. Стоимость в Хэйхэ — 300–500 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-11-1">
-        <name>Подтяжка бровей</name>
-        <vendor>Жуйкан</vendor>
-        <price>42000</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>11</categoryId>
-        <description>Стоимость в Хэйхэ — 3 500 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 3 500 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-11-2">
-        <name>Удаление жировых отложений на задней поверхности шеи</name>
-        <vendor>Жуйкан</vendor>
-        <price>108000</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>11</categoryId>
-        <description>Диапазон цен по прайсу — 108 000–156 000 ₽. Стоимость в Хэйхэ — 9 000–13 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Диапазон цен по прайсу — 108 000–156 000 ₽. Стоимость в Хэйхэ — 9 000–13 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-11-3">
-        <name>Хирургическая подтяжка лица</name>
-        <vendor>Жуйкан</vendor>
-        <price>144000</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>11</categoryId>
-        <description>Стоимость в Хэйхэ — 12 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 12 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-11-4">
-        <name>Хирургическая подтяжка шеи</name>
-        <vendor>Жуйкан</vendor>
-        <price>144000</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>11</categoryId>
-        <description>Стоимость в Хэйхэ — 12 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 12 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-11-5">
-        <name>Малый височный лифтинг</name>
-        <vendor>Жуйкан</vendor>
-        <price>90000</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>11</categoryId>
-        <description>Стоимость в Хэйхэ — 7 500 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 7 500 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-11-6">
-        <name>Репозиция мягких тканей скуловой области</name>
-        <vendor>Жуйкан</vendor>
-        <price>336000</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>11</categoryId>
-        <description>Стоимость в Хэйхэ — 28 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 28 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-11-7">
-        <name>Нитевой лифтинг лица</name>
-        <vendor>Жуйкан</vendor>
-        <price>96000</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>11</categoryId>
-        <description>Стоимость в Хэйхэ — 8 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 8 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-11-8">
-        <name>Пластика ушных раковин с формированием «эльфийских ушей»</name>
-        <vendor>Жуйкан</vendor>
-        <price>96000</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>11</categoryId>
-        <description>Стоимость в Хэйхэ — 8 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 8 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-12-1">
-        <name>Липосакция подбородка</name>
-        <vendor>Жуйкан</vendor>
-        <price>108000</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>12</categoryId>
-        <description>Диапазон цен по прайсу — 108 000–144 000 ₽. Стоимость в Хэйхэ — 9 000–12 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Диапазон цен по прайсу — 108 000–144 000 ₽. Стоимость в Хэйхэ — 9 000–12 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-12-2">
-        <name>Липосакция щёк</name>
-        <vendor>Жуйкан</vendor>
-        <price>108000</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>12</categoryId>
-        <description>Стоимость в Хэйхэ — 9 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 9 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-12-3">
-        <name>Липосакция щёк и подбородка</name>
-        <vendor>Жуйкан</vendor>
-        <price>216000</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>12</categoryId>
-        <description>Стоимость в Хэйхэ — 18 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 18 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-13-1">
-        <name>Блефаропластика верхних или нижних век</name>
-        <vendor>Жуйкан</vendor>
-        <price>48000</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>13</categoryId>
-        <description>Стоимость в Хэйхэ — 4 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 4 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-13-2">
-        <name>Трёхточечная блефаропластика</name>
-        <vendor>Жуйкан</vendor>
-        <price>36000</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>13</categoryId>
-        <description>Стоимость в Хэйхэ — 3 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 3 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-13-3">
-        <name>Полная блефаропластика</name>
-        <vendor>Жуйкан</vendor>
-        <price>42000</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>13</categoryId>
-        <description>Стоимость в Хэйхэ — 3 500 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 3 500 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-13-4">
-        <name>Коррекция птоза верхнего века</name>
-        <vendor>Жуйкан</vendor>
-        <price>38400</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>13</categoryId>
-        <description>Стоимость в Хэйхэ — 3 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 3 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-13-5">
-        <name>Медиальная кантопластика (внутренний угол глаза)</name>
-        <vendor>Жуйкан</vendor>
-        <price>38400</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>13</categoryId>
-        <description>Стоимость в Хэйхэ — 3 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 3 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-13-6">
-        <name>Латеральная кантопластика (наружный угол глаза)</name>
-        <vendor>Жуйкан</vendor>
-        <price>38400</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>13</categoryId>
-        <description>Стоимость в Хэйхэ — 3 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 3 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-13-7">
-        <name>Нитевой лифтинг век</name>
-        <vendor>Жуйкан</vendor>
-        <price>30000</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>13</categoryId>
-        <description>Стоимость в Хэйхэ — 2 500 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 2 500 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-13-8">
-        <name>Блефаропластика через малый разрез</name>
-        <vendor>Жуйкан</vendor>
-        <price>36000</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>13</categoryId>
-        <description>Стоимость в Хэйхэ — 3 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 3 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-14-1">
-        <name>Ринопластика</name>
-        <vendor>Жуйкан</vendor>
-        <price>216000</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>14</categoryId>
-        <description>Стоимость в Хэйхэ — 18 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 18 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-14-2">
-        <name>Ринопластика с использованием хряща одного уха</name>
-        <vendor>Жуйкан</vendor>
-        <price>216000</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>14</categoryId>
-        <description>Стоимость в Хэйхэ — 18 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 18 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-14-3">
-        <name>Нитевая ринопластика</name>
-        <vendor>Жуйкан</vendor>
-        <price>216000</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>14</categoryId>
-        <description>Стоимость в Хэйхэ — 18 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 18 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-15-1">
-        <name>Укорочение расстояния между носом и верхней губой</name>
-        <vendor>Жуйкан</vendor>
-        <price>72000</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>15</categoryId>
-        <description>Стоимость в Хэйхэ — 6 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 6 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-15-2">
-        <name>Формирование ямки над верхней губой</name>
-        <vendor>Жуйкан</vendor>
-        <price>60000</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>15</categoryId>
-        <description>Стоимость в Хэйхэ — 5 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 5 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-15-3">
-        <name>Подтяжка уголков губ</name>
-        <vendor>Жуйкан</vendor>
-        <price>72000</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>15</categoryId>
-        <description>Стоимость в Хэйхэ — 6 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 6 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-15-4">
-        <name>Формирование М-образного контура губ</name>
-        <vendor>Жуйкан</vendor>
-        <price>72000</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>15</categoryId>
-        <description>Стоимость в Хэйхэ — 6 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 6 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-15-5">
-        <name>Хирургическое увеличение тонких губ</name>
-        <vendor>Жуйкан</vendor>
-        <price>72000</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>15</categoryId>
-        <description>Стоимость в Хэйхэ — 6 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 6 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-16-1">
-        <name>Хирургическая коррекция повышенной потливости подмышек</name>
-        <vendor>Жуйкан</vendor>
-        <price>96000</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>16</categoryId>
-        <description>Диапазон цен по прайсу — 96 000–144 000 ₽. Стоимость в Хэйхэ — 8 000–12 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Диапазон цен по прайсу — 96 000–144 000 ₽. Стоимость в Хэйхэ — 8 000–12 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-16-2">
-        <name>Пластика ареолы</name>
-        <vendor>Жуйкан</vendor>
-        <price>180000</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>16</categoryId>
-        <description>Стоимость в Хэйхэ — 15 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 15 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-16-3">
-        <name>Уменьшение сосков</name>
-        <vendor>Жуйкан</vendor>
-        <price>180000</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>16</categoryId>
-        <description>Стоимость в Хэйхэ — 15 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 15 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-16-4">
-        <name>Коррекция втянутого соска</name>
-        <vendor>Жуйкан</vendor>
-        <price>180000</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>16</categoryId>
-        <description>Стоимость в Хэйхэ — 15 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 15 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-16-5">
-        <name>Уменьшение малых половых губ (лабиопластика)</name>
-        <vendor>Жуйкан</vendor>
-        <price>216000</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>16</categoryId>
-        <description>Стоимость в Хэйхэ — 18 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 18 000 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-17-1">
-        <name>Китайский массаж туйна, 30 минут</name>
-        <vendor>Жуйкан</vendor>
-        <price>1080</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>17</categoryId>
-        <description>Стоимость в Хэйхэ — 90 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 90 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-17-2">
-        <name>Общий массаж тела, 45 минут</name>
-        <vendor>Жуйкан</vendor>
-        <price>1440</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>17</categoryId>
-        <description>Стоимость в Хэйхэ — 120 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 120 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-17-3">
-        <name>Массаж ног и стоп, 30 минут</name>
-        <vendor>Жуйкан</vendor>
-        <price>1080</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>17</categoryId>
-        <description>Стоимость в Хэйхэ — 90 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 90 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-17-4">
-        <name>Массаж тёплыми камнями</name>
-        <vendor>Жуйкан</vendor>
-        <price>1800</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>17</categoryId>
-        <description>Стоимость в Хэйхэ — 150 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 150 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-17-5">
-        <name>Массаж гуаша каменным скребком</name>
-        <vendor>Жуйкан</vendor>
-        <price>720</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>17</categoryId>
-        <description>Стоимость в Хэйхэ — 60 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 60 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-18-1">
-        <name>Постановка китайских банок</name>
-        <vendor>Жуйкан</vendor>
-        <price>720</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>18</categoryId>
-        <description>Стоимость в Хэйхэ — 60 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 60 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-18-2">
-        <name>Иглоукалывание, 30 минут</name>
-        <vendor>Жуйкан</vendor>
-        <price>1800</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>18</categoryId>
-        <description>Стоимость в Хэйхэ — 150 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 150 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-18-3">
-        <name>Установка кетгутовых нитей для коррекции веса</name>
-        <vendor>Жуйкан</vendor>
-        <price>6000</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>18</categoryId>
-        <description>Стоимость в Хэйхэ — 500 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 500 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-18-4">
-        <name>Иглонож (акупотомия)</name>
-        <vendor>Жуйкан</vendor>
-        <price>3600</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>18</categoryId>
-        <description>Стоимость в Хэйхэ — 300 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 300 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-18-5">
-        <name>Процедура ТКМ «Чистка сосудов»</name>
-        <vendor>Жуйкан</vendor>
-        <price>1800</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>18</categoryId>
-        <description>Стоимость в Хэйхэ — 150 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 150 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-18-6">
-        <name>Процедура ТКМ «Чистка печени»</name>
-        <vendor>Жуйкан</vendor>
-        <price>1800</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>18</categoryId>
-        <description>Стоимость в Хэйхэ — 150 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 150 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-18-7">
-        <name>Паровая терапия (сюньчжэн)</name>
-        <vendor>Жуйкан</vendor>
-        <price>1800</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>18</categoryId>
-        <description>Стоимость в Хэйхэ — 150 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 150 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-18-8">
-        <name>Моксотерапия (прижигание полынью)</name>
-        <vendor>Жуйкан</vendor>
-        <price>1440</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>18</categoryId>
-        <description>Стоимость в Хэйхэ — 120 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 120 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-19-1">
-        <name>Микроволновая терапия</name>
-        <vendor>Жуйкан</vendor>
         <price>1200</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>19</categoryId>
-        <description>Стоимость в Хэйхэ — 100 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 100 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-19-2">
-        <name>Импульсная электротерапия</name>
-        <vendor>Жуйкан</vendor>
-        <price>720</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>19</categoryId>
-        <description>Стоимость в Хэйхэ — 60 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 60 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-19-3">
-        <name>Прогревание инфракрасной лампой, 15 минут</name>
-        <vendor>Жуйкан</vendor>
-        <price>540</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>19</categoryId>
-        <description>Стоимость в Хэйхэ — 45 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 45 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-19-4">
-        <name>Аппаратное вытяжение шейного и поясничного отделов позвоночника</name>
-        <vendor>Жуйкан</vendor>
-        <price>2040</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>19</categoryId>
-        <description>Стоимость в Хэйхэ — 170 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 170 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-19-5">
-        <name>Электротерапия среднечастотными и интерференционными токами</name>
-        <vendor>Жуйкан</vendor>
-        <price>1440</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>19</categoryId>
-        <description>Стоимость в Хэйхэ — 120 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 120 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-19-6">
-        <name>Магнитовибрационная тепловая терапия</name>
-        <vendor>Жуйкан</vendor>
-        <price>1440</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>19</categoryId>
-        <description>Стоимость в Хэйхэ — 120 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 120 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-19-7">
-        <name>Низкочастотная электроимпульсная терапия</name>
-        <vendor>Жуйкан</vendor>
-        <price>1440</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>19</categoryId>
-        <description>Стоимость в Хэйхэ — 120 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 120 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-19-8">
-        <name>Сеанс в графеновой биоэнергетической резонансной капсуле</name>
-        <vendor>Жуйкан</vendor>
-        <price>2400</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>19</categoryId>
-        <description>Стоимость в Хэйхэ — 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-20-1">
-        <name>Расширенный биохимический анализ крови, 26 показателей</name>
-        <vendor>Жуйкан</vendor>
-        <price>2400</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>20</categoryId>
-        <description>Стоимость в Хэйхэ — 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 200 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-20-2">
-        <name>Скрининг на ВИЧ, сифилис и гепатиты B и C</name>
-        <vendor>Жуйкан</vendor>
-        <price>1800</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>20</categoryId>
-        <description>Стоимость в Хэйхэ — 150 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 150 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-      <offer id="ZK-20-3">
-        <name>Общий анализ крови с лейкоцитарной формулой</name>
-        <vendor>Жуйкан</vendor>
-        <price>720</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>20</categoryId>
-        <description>Стоимость в Хэйхэ — 60 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</description>
-        <shortDescription>Стоимость в Хэйхэ — 60 ¥. Рублёвый эквивалент рассчитан по курсу 12 ₽ за юань.</shortDescription>
-      </offer>
-    </offers>
-  </shop>
-</yml_catalog>
+        <currencyId>CNY</c
